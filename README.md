@@ -9,7 +9,6 @@ This project implements an **Estimated State Feedback (ESF)** control architectu
 The system evaluates control performance across multiple sensing scenarios, proving the critical effectiveness of state-space observers in filtering noisy range and bearing data compared to raw geometric calculations in GPS-denied environments.
 
 ## Visual Proof: Why We Use Observers
-*(Note: Upload your `image_ae2063.png` file to your repository and rename it to `Sensing_Comparison.png` to display it here)*
 
 ![Sensing Options Comparison](Sensing_Comparison.png)
 
