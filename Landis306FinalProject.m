@@ -35,7 +35,7 @@ B = [r/L, 0;
 %% --- 2. Design Selection ---
 % Choose task:
 % 5 = Location Only | 6 = Range & Bearing Observer | 7 = Geometric Estimate
-current_task = 5; 
+current_task = 6; 
 
 % Regulator Gain: How aggressive do we steer? 
 % Try values: 1, 2, 5, 10, 25
